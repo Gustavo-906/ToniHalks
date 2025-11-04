@@ -1,0 +1,234 @@
+/* RESET GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILO GERAL */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #b30000;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-bottom: 2px solid red;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* INPUT DE BUSCA */
+#buscar {
+    padding: 10px;
+    width: 250px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+/* BOTÕES DO HEADER */
+header button, .header-controls button {
+    padding: 10px 20px;
+    background-color: white;
+    color: #b30000;
+    border: 2px solid #b30000;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover, .header-controls button:hover {
+    background-color: #ff0000;
+    color: white;
+}
+
+/* SELECT DE CATEGORIA */
+#filtro-categoria {
+    padding: 8px 12px;
+    border: 2px solid red;
+    border-radius: 5px;
+    background-color: white;
+    color: red;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#filtro-categoria:hover {
+    background-color: red;
+    color: white;
+}
+
+/* CONTAINER DE PRODUTOS */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    background-color: #f8f8f8;
+}
+
+/* PRODUTO */
+.container section {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.3s;
+}
+
+.container section:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.container h2 {
+    font-size: 1.1em;
+    color: #b30000;
+    margin: 10px 0;
+}
+
+.container p {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.container button {
+    background-color: #b30000;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.container button:hover {
+    background-color: #030303;
+}
+
+/* BOTÃO DE CARRINHO NO HEADER */
+.carrinho-btn {
+    background-color: white;
+    color: #b30000;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* MODAL DO CARRINHO */
+.carrinho-modal {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    width: 300px;
+    background: #ffffff;
+    border: 2px solid #b30000;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(184, 168, 168, 0.185);
+    display: none;
+    z-index: 1001;
+}
+
+.carrinho-modal h2 {
+    color: #b30000;
+    margin-bottom: 10px;
+}
+
+.carrinho-modal ul {
+    list-style: none;
+    padding-left: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.carrinho-modal p {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.carrinho-modal button {
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Botões específicos do carrinho */
+.carrinho-modal .remover-btn {
+    background-color: #d9534f;
+    color: white;
+}
+
+.carrinho-modal .limpar-btn {
+    background-color: #555;
+    color: white;
+}
+
+.carrinho-modal .finalizar-btn {
+    background-color: #008000;
+    color: white;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-controls {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    #buscar, #filtro-categoria, .header-controls button {
+        width: 100%;
+    }
+}

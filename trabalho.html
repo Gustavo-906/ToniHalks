@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="trabalho.css">
+    <title>Loja TonyHalks</title>
+    <link rel="icon" href="img/baixados.jpg" type="image/png">
+</head>
+
+<Body>
+    <header>
+             <h1>TonyHalks</h1>
+                <div class="header-controls">
+                    <input type="text" id="buscar" placeholder="Buscar produto...">
+                    <button onclick="filtrarProdutos()">Buscar</button>
+                    <button class="carrinho-btn" onclick="abrirCarrinho()">🛒 Carrinho (<span id="contador-carrinho">0</span>)</button>
+                </div>
+                <select id="filtro-categoria" onchange="filtrarPorCategoria()">
+                    <option value="todos">Todas as Categorias</option>
+                    <option value="shape">Shapes</option>
+                    <option value="truck">Trucks</option>
+                    <option value="roda">Rodas</option>
+                    <option value="rolamento">Rolamentos</option>
+                    <option value="parafuso">Parafusos</option>
+                    <option value="lixa">lixa</option>
+                  </select>
+    </header>
+    <div class="container">
+        <section class="categoria shape">
+            <img src="img/baixados (1).jpg" alt="Produto exemplo">
+            <h2>SHAPE ELEMENT MAPLE 8.0 </h2>
+            <p>Preço:R$249,99</p>
+            <button onclick="adicionarCarrinho(event)">Adicionar</button>
+
+        </section>
+        <section class="categoria shape">
+            <img src="img/baixados (2).jpg" alt="Produto exemplo">
+            <h2>SHAPE SANTA CRUZ MAPLE 8.5</h2>
+            <p>Preço: R$219:99</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria shape">
+            <img src="img/shopping (1).webp" alt="Produto exemplo">
+            <H2>SHAPE SANTA CRUZ MARFIM 8.0</H2>
+            <p>Preço: R$278,99</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria truck">
+            <img src="img/baixados (3).jpg" alt="Produto exemplo">
+            <h2>TRUCK INDEPENDENT COLLAB SANTA<BR>CRUZ BALCK/SILVER STAGE 11 </h2>
+            <P>Preço: R$269,99</P>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria truck">
+            <img src="img/baixados (4).jpg" alt="Produto exemplo">
+            <h2>TRUCK ELEMENT ISOTOPE BLUE 5.25 </h2>
+            <P>Preço: R$199,99</P>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria roda">
+            <img src="img/roda.moska.jpg" alt="Produto exemplo">
+            <h2>RODA MOSKA 55MM ROCK WHITE 53D</h2>
+            <p>Preço: R$169,92</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria roda">
+            <img src="img/baixados.jpg" alt="Produto exemplo">
+            <h2>RODA SPITFIRE 53mm</h2>
+            <p>Preço: R$142,50</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria rolamento">
+            <img src="img/red.bones.webp" alt="Produto exemplo">
+            <h2>Rolamento Black Sheep<br> Gringo Black Gold</h2>
+            <p>Preço: R$189,90</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria rolamento">
+            <img src="img/black.sheep.webp" alt="Produto exemplo">
+            <h2>ROLAMENTO BLACK SHEEP IMPORTADO - RED</h2>
+            <p>Preço: R$59,90</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria rolamento">
+            <img src="img/black.sheep.gold.jpg" alt="Produto exemplo">
+            <h2>Rolamento Black Sheep<br> Gringo Black Gold</h2>
+            <p>Preço: R$86,90</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria parafuso">
+            <img src="img/parafuso.skate.2.jpg" alt="Produto exemplo">
+            <h2>Parafuso De Base SDS Co <br>Allen Porca 10" Black Blue</h2>
+            <p>Preço: R$15,15</p>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+
+        </section>
+        <section class="categoria parafuso">
+            <img src="img/parafuso.skate.jpg" alt="Produto exemplo">
+            <h2>PARAFUSO DE BASE SKATE GENUINE PARTS<BR> "7/8" PHILLIPS BLACK/RED</h2>
+            <P>Preço: R$34,90</P>
+           <button onclick="adicionarCarrinho(event)">Adicionar</button> <!-- CORRETO -->
+        </section>
+        <section class="lixa">
+            <img src="img/lixa skate.webp" alt="produto exemplo">
+            <h2>LIXA SKATEBOARD</h2>
+            <p>Preço: R$14,90</p>
+            <button onclick="adicionarCarrinho(event)">Adicionar</button>
+        </section>
+    </div>
+
+    <script src="trabalho.js"></script>
+</Body>
+
+</html>
